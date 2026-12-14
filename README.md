@@ -44,7 +44,7 @@
 ## 项目结构
 
 ```
-毕设-WEB书籍商城/
+WEB书籍商城/
 ├── mini-mall-monolith/   # Spring Boot 后端
 │   └── src/main/java/com/imooc/mall/
 │       ├── controller/   # REST API 控制层
